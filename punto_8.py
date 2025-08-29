@@ -83,23 +83,6 @@ class Empresa:
             print("         ")
             
 
-empresa=Empresa(3)
-empresa.crear_matriz()
-empresa.agregar_productos("papas", 23 , 50000, "verdura")
-empresa.agregar_productos("fresa", 3 , 30000, "fruta")
-empresa.agregar_productos("arroz", 10 , 20000, "grano")
-empresa.agregar_productos("banano", 6 , 15000, "fruta")
-empresa.agregar_productos("pimenton", 2 , 4000, "verdura")
-empresa.agregar_productos("mango", 10 , 40000, "fruta")
-empresa.agregar_productos("frijoles", 34 , 10000, "grano")
-empresa.agregar_productos("perejil", 6 , 15000, "verdura")
-empresa.agregar_productos("aguacate", 7 , 60000 , "fruta")
-
-empresa.inventario()
-grupo=empresa.agrupar_por_categoria()
-
-empresa.mostrar_por_categoria(grupo)
-
 
         
 
